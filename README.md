@@ -171,8 +171,7 @@
 ## 📧 联系方式
 
 - GitHub: [@yangyql12](https://github.com/yangyql12)
-- Email: （待补充）
-
+- Email: yangqilin@gzhmu.edu.cn
 ---
 
 **如果这个项目对你有帮助，请给它一个 ⭐️**
